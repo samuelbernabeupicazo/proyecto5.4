@@ -8,6 +8,6 @@ package com.mycompany.mavenproject1;
  *
  * @author samu_
  */
-public class circulo {
+public class Circulo {
     
 }
