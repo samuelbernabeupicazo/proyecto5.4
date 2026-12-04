@@ -9,5 +9,5 @@ package com.mycompany.mavenproject1;
  * @author samu_
  */
 public class triangulo {
-    
+    asas
 }
